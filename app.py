@@ -1,4 +1,5 @@
-
+import eventlet
+eventlet.monkey_patch()
 from flask import Flask, render_template, request, redirect, url_for
 from flask_socketio import SocketIO, emit
 from models import session, Scheme, Feedback
